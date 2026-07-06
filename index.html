@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Swasthya | Health & Hygiene Hub | SDG 3</title>
+    <meta name="description" content="A comprehensive awareness platform for United Nations Sustainable Development Goal 3 (SDG 3) - Good Health & Well-being, focusing on health, hygiene, disease prevention, and healthy habits.">
+    <!-- Google Fonts - Poppins & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+    
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="spinner"></div>
+        <p>Loading Project Swasthya...</p>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- Sticky Header & Navigation -->
+    <header class="navbar-header">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <i class="fa-solid fa-heart-pulse"></i> Project <span>Swasthya</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About SDG 3</a></li>
+                    <li><a href="#hygiene" class="nav-link">Hygiene</a></li>
+                    <li><a href="#prevention" class="nav-link">Prevention</a></li>
+                    <li><a href="#handwash" class="nav-link">Handwash</a></li>
+                    <li><a href="#calculators" class="nav-link">Calculators</a></li>
+                    <li><a href="#tracker" class="nav-link">Tracker</a></li>
+                    <li><a href="#quiz" class="nav-link">Quiz</a></li>
+                    <li><a href="survey.html" class="nav-link"><i class="fa-solid fa-clipboard-list"></i> Survey</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="floating-icons-container">
+            <i class="fa-solid fa-heartbeat float-icon icon-1"></i>
+            <i class="fa-solid fa-stethoscope float-icon icon-2"></i>
+            <i class="fa-solid fa-capsules float-icon icon-3"></i>
+            <i class="fa-solid fa-droplet float-icon icon-4"></i>
+            <i class="fa-solid fa-hand-holding-hand float-icon icon-5"></i>
+            <i class="fa-solid fa-apple-whole float-icon icon-6"></i>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="tagline"><i class="fa-solid fa-star"></i> SDG 3 Initiative</span>
+                <h1>Project Swasthya</h1>
+                <p class="subtitle">Healthy Habits, Healthy Life</p>
+                <p class="intro-text">
+                    Welcome to Project Swasthya, a comprehensive Health & Hygiene Hub aligning with the United Nations Sustainable Development Goal 3 to promote health, sanitation, and hygiene. Start building a stronger, healthier life today through preventive care, daily checkups, and conscious routines.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary ripple">Explore Now <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#handwash" class="btn btn-secondary ripple">Learn Handwashing <i class="fa-solid fa-hands-bubbles"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <!-- Healthcare Illustration SVG or Placeholder -->
+                <div class="illustration-card">
+                    <svg viewBox="0 0 500 400" width="100%" height="100%" class="hero-svg">
+                        <defs>
+                            <linearGradient id="svgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="var(--primary-color)" />
+                                <stop offset="100%" stop-color="var(--secondary-color)" />
+                            </linearGradient>
+                            <filter id="shadow">
+                                <feDropShadow dx="2" dy="6" stdDeviation="4" flood-color="rgba(0,0,0,0.15)"/>
+                            </filter>
+                        </defs>
+                        <!-- Background Circle -->
+                        <circle cx="250" cy="200" r="160" fill="url(#svgGrad)" opacity="0.1" />
+                        <circle cx="250" cy="200" r="120" fill="url(#svgGrad)" opacity="0.15" />
+                        <!-- Shield (Protection) -->
+                        <path d="M 250,90 C 310,90 350,110 350,150 C 350,230 250,290 250,310 C 250,290 150,230 150,150 C 150,110 190,90 250,90 Z" fill="url(#svgGrad)" filter="url(#shadow)"/>
+                        <!-- Heartbeat inside Shield -->
+                        <path d="M 190,200 L 220,200 L 230,170 L 245,230 L 260,150 L 275,215 L 285,200 L 310,200" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+                        <!-- Floating Bubbles -->
+                        <circle cx="120" cy="120" r="15" fill="var(--accent-color)" opacity="0.8" />
+                        <circle cx="380" cy="280" r="22" fill="var(--primary-light)" opacity="0.6" />
+                        <circle cx="140" cy="280" r="18" fill="var(--secondary-color)" opacity="0.5" />
+                        <circle cx="360" cy="110" r="12" fill="var(--primary-color)" opacity="0.7" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About SDG 3 Section -->
+    <section id="about" class="about-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Global Goals</span>
+                <h2>Sustainable Development Goal 3</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Ensure healthy lives and promote well-being for all at all ages.</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-info-card glass">
+                    <h3>What is SDG 3?</h3>
+                    <p>Sustainable Development Goal 3 (SDG 3) is one of the 17 Global Goals established by the United Nations in 2015. It focuses on tackling major health challenges, improving sanitation, and building resilient health systems globally to ensure everyone has access to quality care and live a life of well-being.</p>
+                    <a href="https://sdgs.un.org/goals/goal3" target="_blank" rel="noopener noreferrer" class="read-more-link">Official SDG 3 Website <i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+                
+                <div class="about-info-card glass">
+                    <h3>Why Health & Hygiene Matter</h3>
+                    <p>Preventive healthcare starts with clean environments and personal hygiene habits. Better hygiene prevents the spread of infectious diseases, lowers childhood mortality, improves nutritional outcomes, and strengthens communities, making hygiene the most affordable and impactful health tool.</p>
+                </div>
+            </div>
+
+            <!-- Animated Counters -->
+            <div class="counters-grid">
+                <div class="counter-card glass">
+                    <div class="counter-icon"><i class="fa-solid fa-face-smile"></i></div>
+                    <div class="counter-number-wrapper">
+                        <span class="counter" data-target="95">0</span>%
+                    </div>
+                    <p class="counter-label">Reduction in Preventable Diseases with Proper Handwashing</p>
+                </div>
+                <div class="counter-card glass">
+                    <div class="counter-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <div class="counter-number-wrapper">
+                        <span class="counter" data-target="2.2">0</span>B
+                    </div>
+                    <p class="counter-label">People lacking safe drinking water globally</p>
+                </div>
+                <div class="counter-card glass">
+                    <div class="counter-icon"><i class="fa-solid fa-hospital-user"></i></div>
+                    <div class="counter-number-wrapper">
+                        <span class="counter" data-target="300">0</span>k+
+                    </div>
+                    <p class="counter-label">Health professionals needed to meet SDG goals</p>
+                </div>
+                <div class="counter-card glass">
+                    <div class="counter-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="counter-number-wrapper">
+                        <span class="counter" data-target="100">0</span>%
+                    </div>
+                    <p class="counter-label">Commitment to Health & Wellness awareness</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Hygiene Section -->
+    <section id="hygiene" class="hygiene-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Self-Care Guidelines</span>
+                <h2>Personal Hygiene Practices</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Establishing simple daily routines is key to maintaining personal health and safeguarding those around you.</p>
+            </div>
+            
+            <div class="hygiene-grid">
+                <!-- 1. Handwashing -->
+                <div class="hygiene-card glass">
+                    <div class="hygiene-icon-box color-1">
+                        <i class="fa-solid fa-hands-bubbles"></i>
+                    </div>
+                    <h3>Handwashing</h3>
+                    <p class="hygiene-desc">Washing hands with soap and running water for at least 20 seconds is critical.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Prevents respiratory and gastrointestinal infections. Stops germ spread.</span>
+                    </div>
+                </div>
+                <!-- 2. Oral Hygiene -->
+                <div class="hygiene-card glass">
+                    <div class="hygiene-icon-box color-2">
+                        <i class="fa-solid fa-tooth"></i>
+                    </div>
+                    <h3>Oral Hygiene</h3>
+                    <p class="hygiene-desc">Brush twice daily and floss regularly. Replace toothbrushes every 3 months.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Prevents cavities, gum disease, bad breath, and associated heart risks.</span>
+                    </div>
+                </div>
+                <!-- 3. Bathing -->
+                <div class="hygiene-card glass">
+                    <div class="hygiene-icon-box color-3">
+                        <i class="fa-solid fa-shower"></i>
+                    </div>
+                    <h3>Bathing</h3>
+                    <p class="hygiene-desc">Bathe daily with mild soap to clean sweat, dirt, dead skin, and external bacteria.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Refreshes the body, prevents skin rashes, body odor, and skin infections.</span>
+                    </div>
+                </div>
+                <!-- 4. Nail Care -->
+                <div class="hygiene-card glass">
+                    <div class="hygiene-icon-box color-4">
+                        <i class="fa-solid fa-scissors"></i>
+                    </div>
+                    <h3>Nail Care</h3>
+                    <p class="hygiene-desc">Keep finger and toenails trimmed short and clean. Brush underneath frequently.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Prevents bacteria/parasite accumulation that gets transferred during eating.</span>
+                    </div>
+                </div>
+                <!-- 5. Clean Clothes -->
+                <div class="hygiene-card glass">
+                    <div class="fa-solid fa-shirt hygiene-icon-box color-5"></div>
+                    <h3>Clean Clothes</h3>
+                    <p class="hygiene-desc">Wash clothes and bedding regularly. Wear fresh undergarments daily.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Kills germs, dust mites, and prevents body odor and fungal skin conditions.</span>
+                    </div>
+                </div>
+                <!-- 6. Safe Drinking Water -->
+                <div class="hygiene-card glass">
+                    <div class="hygiene-icon-box color-6">
+                        <i class="fa-solid fa-glass-water"></i>
+                    </div>
+                    <h3>Safe Drinking Water</h3>
+                    <p class="hygiene-desc">Drink clean, filtered, or boiled water. Wash storage containers daily.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Essential for kidney function, temperature regulation, and avoiding water-borne toxins.</span>
+                    </div>
+                </div>
+                <!-- 7. Healthy Food -->
+                <div class="hygiene-card glass">
+                    <div class="hygiene-icon-box color-7">
+                        <i class="fa-solid fa-carrot"></i>
+                    </div>
+                    <h3>Healthy Food</h3>
+                    <p class="hygiene-desc">Eat clean, nutrient-dense whole foods. Wash fruits and vegetables before consuming.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Bolsters immune defense, regulates blood sugar, and provides energy.</span>
+                    </div>
+                </div>
+                <!-- 8. Exercise -->
+                <div class="hygiene-card glass">
+                    <div class="hygiene-icon-box color-8">
+                        <i class="fa-solid fa-dumbbell"></i>
+                    </div>
+                    <h3>Exercise</h3>
+                    <p class="hygiene-desc">Get 30 minutes of physical activity daily. Walk, run, dance, or lift weights.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Improves cardiovascular health, lifts mood, and strengthens muscles.</span>
+                    </div>
+                </div>
+                <!-- 9. Adequate Sleep -->
+                <div class="hygiene-card glass">
+                    <div class="hygiene-icon-box color-9">
+                        <i class="fa-solid fa-bed"></i>
+                    </div>
+                    <h3>Adequate Sleep</h3>
+                    <p class="hygiene-desc">Ensure 7-9 hours of continuous sleep to let your body repair and recharge.</p>
+                    <div class="hygiene-benefits">
+                        <span><strong>Benefits:</strong> Enhances memory, supports immune function, and lowers stress hormones.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disease Prevention Section -->
+    <section id="prevention" class="prevention-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Defense Strategies</span>
+                <h2>Disease Prevention Guide</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Learn about common infectious and lifestyle illnesses. Click on each card to expand and view detailed symptoms, causes, prevention, and first aid.</p>
+            </div>
+
+            <div class="prevention-grid">
+                <!-- Dengue -->
+                <div class="prevention-card glass" data-id="dengue">
+                    <div class="prevention-header">
+                        <div class="prevention-icon-title">
+                            <i class="fa-solid fa-mosquito icon-main"></i>
+                            <h3>Dengue</h3>
+                        </div>
+                        <span class="expand-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <div class="prevention-content">
+                        <div class="prevention-body">
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-triangle-exclamation"></i> Symptoms</h4>
+                                <p>High fever, severe headache, pain behind eyes, joint and muscle pain, fatigue, nausea, vomiting, skin rash.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-circle-question"></i> Causes</h4>
+                                <p>Transmission of Dengue virus via the bite of infected Aedes aegypti mosquitoes.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-shield"></i> Prevention</h4>
+                                <p>Use mosquito repellents, wear long sleeves, install window screens, empty stagnant water containers around home.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-kit-medical"></i> First Aid / Tips</h4>
+                                <p>Drink plenty of fluids, take paracetamol for pain/fever (avoid aspirin/ibuprofen as they increase bleeding risk), get absolute bed rest, consult doctor immediately if red spots or nosebleeds appear.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Malaria -->
+                <div class="prevention-card glass" data-id="malaria">
+                    <div class="prevention-header">
+                        <div class="prevention-icon-title">
+                            <i class="fa-solid fa-mosquito-net icon-main"></i>
+                            <h3>Malaria</h3>
+                        </div>
+                        <span class="expand-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <div class="prevention-content">
+                        <div class="prevention-body">
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-triangle-exclamation"></i> Symptoms</h4>
+                                <p>Chills, high fever, sweating, headaches, nausea, vomiting, muscle aches, anemia, jaundice.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-circle-question"></i> Causes</h4>
+                                <p>Plasmodium parasites transmitted through the bites of infected female Anopheles mosquitoes.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-shield"></i> Prevention</h4>
+                                <p>Sleep under insecticide-treated bed nets, use insect sprays, wear protective clothing, clear nearby weeds and puddles.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-kit-medical"></i> First Aid / Tips</h4>
+                                <p>Seek medical diagnosis immediately for blood test. Start anti-malarial medication early. Stay hydrated and monitor body temperature.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Typhoid -->
+                <div class="prevention-card glass" data-id="typhoid">
+                    <div class="prevention-header">
+                        <div class="prevention-icon-title">
+                            <i class="fa-solid fa-bacteria icon-main"></i>
+                            <h3>Typhoid</h3>
+                        </div>
+                        <span class="expand-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <div class="prevention-content">
+                        <div class="prevention-body">
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-triangle-exclamation"></i> Symptoms</h4>
+                                <p>Sustained high fever, weakness, stomach pain, headache, diarrhea or constipation, loss of appetite, flat rose-colored spots rash.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-circle-question"></i> Causes</h4>
+                                <p>Salmonella typhi bacteria contracted through contaminated food or drinking water.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-shield"></i> Prevention</h4>
+                                <p>Drink purified/bottled water, eat freshly cooked food, avoid raw vegetables/fruits that you cannot peel, wash hands before eating.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-kit-medical"></i> First Aid / Tips</h4>
+                                <p>Antibiotic treatment prescribed by doctor. Rest, hydrate with oral rehydration salts (ORS), eat soft, easy-to-digest food.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cholera -->
+                <div class="prevention-card glass" data-id="cholera">
+                    <div class="prevention-header">
+                        <div class="prevention-icon-title">
+                            <i class="fa-solid fa-virus-covid icon-main"></i>
+                            <h3>Cholera</h3>
+                        </div>
+                        <span class="expand-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <div class="prevention-content">
+                        <div class="prevention-body">
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-triangle-exclamation"></i> Symptoms</h4>
+                                <p>Severe watery diarrhea (rice-water stools), vomiting, rapid heart rate, loss of skin elasticity, low blood pressure, severe dehydration.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-circle-question"></i> Causes</h4>
+                                <p>Ingesting food or water contaminated with Vibrio cholerae bacteria.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-shield"></i> Prevention</h4>
+                                <p>Wash hands frequently, boil/chlorinate water, eat well-cooked hot meals, avoid street food in affected regions.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-kit-medical"></i> First Aid / Tips</h4>
+                                <p>Immediate administration of Oral Rehydration Salts (ORS) is life-saving. In severe cases, intravenous fluids and antibiotics are required.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COVID-19 -->
+                <div class="prevention-card glass" data-id="covid19">
+                    <div class="prevention-header">
+                        <div class="prevention-icon-title">
+                            <i class="fa-solid fa-head-side-mask icon-main"></i>
+                            <h3>COVID-19</h3>
+                        </div>
+                        <span class="expand-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <div class="prevention-content">
+                        <div class="prevention-body">
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-triangle-exclamation"></i> Symptoms</h4>
+                                <p>Fever, dry cough, tiredness, loss of taste or smell, sore throat, difficulty breathing in severe cases.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-circle-question"></i> Causes</h4>
+                                <p>SARS-CoV-2 virus spreading through droplets or airborne particles from infected individuals.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-shield"></i> Prevention</h4>
+                                <p>Get vaccinated, wear masks in crowded spaces, maintain social distance, wash hands often, ventilate indoor spaces.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-kit-medical"></i> First Aid / Tips</h4>
+                                <p>Isolate at home, check oxygen levels with oximeter, take fever-reducing medication. Seek immediate emergency medical care if chest pain or shortness of breath occurs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Poisoning -->
+                <div class="prevention-card glass" data-id="foodpoison">
+                    <div class="prevention-header">
+                        <div class="prevention-icon-title">
+                            <i class="fa-solid fa-shrimp icon-main"></i>
+                            <h3>Food Poisoning</h3>
+                        </div>
+                        <span class="expand-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <div class="prevention-content">
+                        <div class="prevention-body">
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-triangle-exclamation"></i> Symptoms</h4>
+                                <p>Nausea, vomiting, diarrhea, abdominal cramps, mild fever, weakness.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-circle-question"></i> Causes</h4>
+                                <p>Consuming food contaminated with toxic bacteria (E. coli, Salmonella), viruses, or chemical agents due to poor cooking or storage.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-shield"></i> Prevention</h4>
+                                <p>Wash hands and utensils, keep raw meat separate, cook foods to safe internal temperatures, refrigerate leftovers promptly.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4><i class="fa-solid fa-kit-medical"></i> First Aid / Tips</h4>
+                                <p>Let the stomach settle (avoid food for a few hours), sip water or electrolyte solutions, eat bland foods (BRAT diet: bananas, rice, applesauce, toast) when ready. Seek help if diarrhea lasts over 3 days.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Handwashing Guide Section -->
+    <section id="handwash" class="handwash-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Interactive Training</span>
+                <h2>WHO Handwashing Guide</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Master the official 7 steps recommended by the World Health Organization to keep your hands fully clean and pathogen-free.</p>
+            </div>
+
+            <div class="handwash-layout glass">
+                <!-- Circular Timer Block -->
+                <div class="timer-column">
+                    <div class="timer-circle-container">
+                        <svg class="timer-svg" viewBox="0 0 200 200">
+                            <!-- Track Circle -->
+                            <circle class="timer-track" cx="100" cy="100" r="85"></circle>
+                            <!-- Progress Circle -->
+                            <circle class="timer-bar" id="timer-bar" cx="100" cy="100" r="85"></circle>
+                        </svg>
+                        <div class="timer-text">
+                            <span id="countdown-number">20</span>
+                            <small>seconds</small>
+                        </div>
+                    </div>
+                    <div class="timer-controls">
+                        <button id="timer-start" class="btn btn-primary btn-sm ripple">Start <i class="fa-solid fa-play"></i></button>
+                        <button id="timer-reset" class="btn btn-secondary btn-sm ripple">Reset <i class="fa-solid fa-rotate-left"></i></button>
+                    </div>
+                    <div id="success-notification" class="success-notification hide">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <p class="success-title">Awesome Job!</p>
+                        <p>Great! Your hands are now properly cleaned.</p>
+                    </div>
+                </div>
+
+                <!-- Steps Navigation / View Block -->
+                <div class="steps-column">
+                    <div class="step-card" id="step-card">
+                        <div class="step-header">
+                            <span class="step-badge">Step <span id="current-step-num">1</span> of 7</span>
+                            <h3 id="step-title">Rub hands palm to palm</h3>
+                        </div>
+                        <div class="step-animation-box" id="step-animation-box">
+                            <i class="fa-solid fa-hands-bubbles step-animation-icon" id="step-icon"></i>
+                        </div>
+                        <p class="step-instruction" id="step-instruction">Wet hands with clean water, apply soap, and rub your palms together in a circular motion to create lather.</p>
+                    </div>
+                    <div class="step-navigation">
+                        <button id="prev-step" class="btn btn-icon ripple" disabled aria-label="Previous Step"><i class="fa-solid fa-chevron-left"></i></button>
+                        <div class="step-dots" id="step-dots">
+                            <!-- JS will inject dots -->
+                        </div>
+                        <button id="next-step" class="btn btn-icon ripple" aria-label="Next Step"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Calculators Section -->
+    <section id="calculators" class="calculators-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Personal Analytics</span>
+                <h2>Wellness Calculators</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Assess your Body Mass Index (BMI) and discover your recommended daily water requirements instantly.</p>
+            </div>
+
+            <div class="calculators-grid">
+                <!-- BMI Calculator -->
+                <div class="calculator-card glass">
+                    <div class="calc-header">
+                        <i class="fa-solid fa-weight-scale"></i>
+                        <h3>BMI Calculator</h3>
+                    </div>
+                    <div class="calc-form">
+                        <div class="input-group">
+                            <label for="bmi-weight">Weight (kg)</label>
+                            <input type="number" id="bmi-weight" placeholder="e.g., 70" min="10" max="300" step="0.1">
+                        </div>
+                        <div class="input-group">
+                            <label for="bmi-height">Height (cm)</label>
+                            <input type="number" id="bmi-height" placeholder="e.g., 175" min="50" max="250" step="1">
+                        </div>
+                        <button id="calculate-bmi" class="btn btn-primary btn-full ripple">Calculate BMI</button>
+                    </div>
+                    <!-- Animated result card -->
+                    <div id="bmi-result-card" class="result-card hide">
+                        <div class="result-number" id="bmi-val">--.-</div>
+                        <div class="result-category" id="bmi-cat">Enter details above</div>
+                        <div class="result-feedback" id="bmi-feedback">Your category guidelines will appear here.</div>
+                    </div>
+                </div>
+
+                <!-- Water Calculator -->
+                <div class="calculator-card glass">
+                    <div class="calc-header">
+                        <i class="fa-solid fa-faucet-drip"></i>
+                        <h3>Water Intake Calculator</h3>
+                    </div>
+                    <div class="calc-form">
+                        <div class="input-group">
+                            <label for="water-weight">Your Weight (kg)</label>
+                            <input type="number" id="water-weight" placeholder="e.g., 65" min="10" max="300" step="0.1">
+                        </div>
+                        <button id="calculate-water" class="btn btn-primary btn-full ripple">Calculate Hydration Goal</button>
+                    </div>
+                    <!-- Animated result card -->
+                    <div id="water-result-card" class="result-card hide">
+                        <div class="result-number"><span id="water-val">0.0</span> L</div>
+                        <div class="result-category">Daily Hydration Target</div>
+                        <div class="result-feedback" id="water-feedback">Daily hydration tips will appear here.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Healthy Habits Tracker Section -->
+    <section id="tracker" class="tracker-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Habit Builder</span>
+                <h2>Daily Healthy Habits Tracker</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Track and check off your daily hygiene routines. Your progress is saved automatically via local storage so you can build long-term wellness habits.</p>
+            </div>
+
+            <div class="tracker-wrapper glass">
+                <div class="tracker-header">
+                    <h3>Today's Progress</h3>
+                    <div class="progress-container">
+                        <div class="progress-bar-outer">
+                            <div class="progress-bar-inner" id="habit-progress-bar" style="width: 0%;"></div>
+                        </div>
+                        <span class="progress-percent" id="habit-percent">0%</span>
+                    </div>
+                </div>
+                
+                <div class="habits-list" id="habits-list">
+                    <label class="habit-item">
+                        <input type="checkbox" class="habit-checkbox" data-index="0">
+                        <span class="checkmark"></span>
+                        <span class="habit-name">Brush Teeth (Morning & Night)</span>
+                        <i class="fa-solid fa-tooth habit-icon"></i>
+                    </label>
+                    <label class="habit-item">
+                        <input type="checkbox" class="habit-checkbox" data-index="1">
+                        <span class="checkmark"></span>
+                        <span class="habit-name">Wash Hands frequently (Before food, after toilet)</span>
+                        <i class="fa-solid fa-hands-bubbles habit-icon"></i>
+                    </label>
+                    <label class="habit-item">
+                        <input type="checkbox" class="habit-checkbox" data-index="2">
+                        <span class="checkmark"></span>
+                        <span class="habit-name">Drink Sufficient Water (At least 8 glasses)</span>
+                        <i class="fa-solid fa-glass-water habit-icon"></i>
+                    </label>
+                    <label class="habit-item">
+                        <input type="checkbox" class="habit-checkbox" data-index="3">
+                        <span class="checkmark"></span>
+                        <span class="habit-name">Eat Healthy Balanced Food (Fresh greens/fruits)</span>
+                        <i class="fa-solid fa-carrot habit-icon"></i>
+                    </label>
+                    <label class="habit-item">
+                        <input type="checkbox" class="habit-checkbox" data-index="4">
+                        <span class="checkmark"></span>
+                        <span class="habit-name">Exercise / Physical Activity (30 mins minimum)</span>
+                        <i class="fa-solid fa-dumbbell habit-icon"></i>
+                    </label>
+                    <label class="habit-item">
+                        <input type="checkbox" class="habit-checkbox" data-index="5">
+                        <span class="checkmark"></span>
+                        <span class="habit-name">Sleep 7-8 Hours continuous</span>
+                        <i class="fa-solid fa-bed habit-icon"></i>
+                    </label>
+                    <label class="habit-item">
+                        <input type="checkbox" class="habit-checkbox" data-index="6">
+                        <span class="checkmark"></span>
+                        <span class="habit-name">Wear Clean, Washed Clothes</span>
+                        <i class="fa-solid fa-shirt habit-icon"></i>
+                    </label>
+                    <label class="habit-item">
+                        <input type="checkbox" class="habit-checkbox" data-index="7">
+                        <span class="checkmark"></span>
+                        <span class="habit-name">Keep Surroundings Clean (Dust & mop)</span>
+                        <i class="fa-solid fa-broom habit-icon"></i>
+                    </label>
+                </div>
+
+                <div class="tracker-footer">
+                    <button id="reset-habits" class="btn btn-secondary ripple"><i class="fa-solid fa-trash-can"></i> Reset Tracker</button>
+                    <p id="tracker-message" class="tracker-message">Keep going! Clean habits sustain a healthy mind and body.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Confetti Canvas -->
+        <canvas id="confetti-canvas" class="confetti-canvas"></canvas>
+    </section>
+
+    <!-- Health Quiz Section -->
+    <section id="quiz" class="quiz-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Challenge Yourself</span>
+                <h2>Health & Hygiene Quiz</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Assess your understanding of preventive care, hygiene requirements, and SDG 3 concepts. Score 80%+ to unlock a certificate!</p>
+            </div>
+
+            <div class="quiz-container glass">
+                
+                <!-- Start Screen -->
+                <div id="quiz-start-screen" class="quiz-screen">
+                    <div class="quiz-intro">
+                        <i class="fa-solid fa-graduation-cap quiz-main-icon"></i>
+                        <h3>Are you ready to test your health IQ?</h3>
+                        <p>This quiz contains 10 multiple-choice questions on sanitation, pathogens, vaccine-preventable diseases, hydration, and nutritional goals.</p>
+                        <button id="start-quiz-btn" class="btn btn-primary ripple">Start Quiz <i class="fa-solid fa-play"></i></button>
+                    </div>
+                </div>
+
+                <!-- Active Quiz Screen -->
+                <div id="quiz-active-screen" class="quiz-screen hide">
+                    <div class="quiz-progress-bar-container">
+                        <div class="quiz-progress-bar-fill" id="quiz-progress-fill" style="width: 10%;"></div>
+                    </div>
+                    <div class="quiz-meta">
+                        <span class="question-number">Question <span id="q-current">1</span> of 10</span>
+                        <span class="quiz-score-indicator">Current Score: <span id="q-score">0</span></span>
+                    </div>
+                    <h3 id="question-text" class="question-text">Question loading...</h3>
+                    
+                    <div class="options-container" id="options-container">
+                        <!-- Options injected dynamically by JS -->
+                    </div>
+
+                    <div id="explanation-container" class="explanation-container hide">
+                        <h4 id="explanation-status">Correct!</h4>
+                        <p id="explanation-text">Explanation details...</p>
+                        <button id="next-question-btn" class="btn btn-primary ripple">Next Question <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <!-- Certificate Completion Screen -->
+                <div id="quiz-end-screen" class="quiz-screen hide">
+                    <div class="certificate-wrapper" id="certificate-wrapper">
+                        <div class="certificate border-design">
+                            <div class="certificate-header">
+                                <i class="fa-solid fa-award award-icon"></i>
+                                <h2>Certificate of Achievement</h2>
+                                <p class="cert-subtitle">Community Service Project | Health & Hygiene Hub</p>
+                            </div>
+                            <div class="certificate-body">
+                                <p>This is to certify that you have successfully completed the</p>
+                                <h3>Health & Hygiene Assessment</h3>
+                                <p>demonstrating a solid grasp of sanitation, disease prevention, and SDG 3 values with an outstanding score of</p>
+                                <div class="cert-score" id="cert-score-val">10 / 10</div>
+                                <p class="cert-date" id="cert-date">Date: July 6, 2026</p>
+                            </div>
+                            <div class="certificate-footer">
+                                <div class="sig-block">
+                                    <span class="sig-line"></span>
+                                    <p>Guide Representative</p>
+                                </div>
+                                <div class="sig-block">
+                                    <span class="sig-line"></span>
+                                    <p>SDG 3 Volunteer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="quiz-end-controls">
+                        <button id="print-cert-btn" class="btn btn-primary ripple"><i class="fa-solid fa-print"></i> Print / Save Certificate</button>
+                        <button id="restart-quiz-btn" class="btn btn-secondary ripple"><i class="fa-solid fa-rotate-left"></i> Restart Quiz</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CSP Activities Gallery Section -->
+    <section id="gallery" class="gallery-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Field Work</span>
+                <h2>Community Service Project Gallery</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Visual documentation of our student volunteer campaigns, health distribution programs, and direct public awareness initiatives.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Card 1 -->
+                <div class="gallery-card glass">
+                    <div class="gallery-image-placeholder">
+                        <i class="fa-solid fa-bullhorn"></i>
+                        <span class="placeholder-text">Health Awareness Program</span>
+                    </div>
+                    <div class="gallery-body">
+                        <h3>Health Awareness Program</h3>
+                        <p>Conducting workshops in local community halls on fundamental sanitation, safe sewage handling, and hand hygiene habits.</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="gallery-card glass">
+                    <div class="gallery-image-placeholder">
+                        <i class="fa-solid fa-box-tissue"></i>
+                        <span class="placeholder-text">Healthcare Kit Distribution</span>
+                    </div>
+                    <div class="gallery-body">
+                        <h3>Healthcare Kit Distribution</h3>
+                        <p>Supplying essential personal hygiene kits containing masks, hand sanitizers, soaps, oral kits, and informative leaflets to target households.</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="gallery-card glass">
+                    <div class="gallery-image-placeholder">
+                        <i class="fa-solid fa-users"></i>
+                        <span class="placeholder-text">Student Volunteers Campaign</span>
+                    </div>
+                    <div class="gallery-body">
+                        <h3>Student Volunteers Campaign</h3>
+                        <p>Our dedicated college volunteers collaborating to clean school campus grounds and install recycling points to improve environmental hygiene.</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="gallery-card glass">
+                    <div class="gallery-image-placeholder">
+                        <i class="fa-solid fa-comments"></i>
+                        <span class="placeholder-text">Community Interaction Sessions</span>
+                    </div>
+                    <div class="gallery-body">
+                        <h3>Community Interaction</h3>
+                        <p>Engaging directly with families to document wellness feedback, conduct surveys, and track water quality index indicators.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Feedback Section -->
+    <section id="contact" class="contact-section section-padding scroll-reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Get In Touch</span>
+                <h2>Contact & Feedback</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Submit your feedback, query, or suggestions to our Community Service Project team.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info Column -->
+                <div class="contact-info-column glass">
+                    <div class="csp-meta-block">
+                        <h3><i class="fa-solid fa-university"></i> Academic Project</h3>
+                        <p class="college-title">College: <span>Vemu Institute of Technology</span></p>
+                        <p class="guide-title">Project Guide: <span>Ms. Sreevani</span></p>
+                    </div>
+
+                    <div class="team-block">
+                        <h4><i class="fa-solid fa-users-gear"></i> Team Members</h4>
+                        <ul class="team-list">
+                            <li>Reddyvari Jahnavi (Lead Coordinator & Website designer)</li>
+                            <li>R. Mahitha Reddy (Research Coordinator)</li>
+                            <li>T. Mahathi (Documentation Coordinator)</li>
+                            <li>N. Moulika (Survey & Data Coordinator)</li>
+                            <li>S. Saniya (Awareness Coordinator)</li>
+                            <li>E. Bhargavi Priyadharshini (Volunteer Coordinator)</li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-methods">
+                        <div class="method-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p>jahnavireddyvari30@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="method-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <h5>Support Line</h5>
+                                <p>+91 99897 237213</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form & Map Column -->
+                <div class="contact-form-column glass">
+                    <h3>Feedback Form</h3>
+                    <form id="feedback-form" action="https://formspree.io/f/mqkrgyer" method="POST" novalidate>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" name="name" placeholder="Your Name" required>
+                                <span class="error-msg" id="name-error">Please enter your name</span>
+                            </div>
+                            <div class="input-group">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" name="email" placeholder="Your Email" required>
+                                <span class="error-msg" id="email-error">Please enter a valid email</span>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" placeholder="Feedback/Query Topic" required>
+                            <span class="error-msg" id="subject-error">Please enter a subject</span>
+                        </div>
+                        <div class="input-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="5" placeholder="Share your suggestions, project feedback, or queries..." required></textarea>
+                            <span class="error-msg" id="message-error">Please enter your message</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary ripple">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                    
+                    <div id="form-success-box" class="form-success-box hide">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <h4>Message Saved!</h4>
+                        <p>Thank you for your feedback! Your message has been saved to the Local Database. Click the button below to view it instantly.</p>
+                    </div>
+
+                    <button id="view-feedback-btn" class="btn btn-secondary btn-full ripple" style="margin-top: 15px;"><i class="fa-solid fa-inbox"></i> View Submitted Messages (Local DB)</button>
+
+                    <!-- Map Placeholder -->
+                    <div class="map-placeholder">
+                        <div class="map-inner">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>Google Maps Location</span>
+                            <small>Vemu Institute of Technology, P. Kothakota, Chittoor, AP, India</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-heart-pulse"></i> Project <span>Swasthya</span>
+                </div>
+                <p>Spreading health and hygiene awareness in alignment with UN Sustainable Development Goal 3 (Good Health and Well-being).</p>
+                <div class="sdg-logo-placeholder">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>SDG Goal 3 Initiative</span>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About SDG 3</a></li>
+                    <li><a href="#hygiene">Hygiene Cards</a></li>
+                    <li><a href="#prevention">Disease Prevention</a></li>
+                    <li><a href="#handwash">WHO Guide</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Interactive Tools</h4>
+                <ul>
+                    <li><a href="#calculators">BMI Calculator</a></li>
+                    <li><a href="#calculators">Water Intake</a></li>
+                    <li><a href="#tracker">Habit Tracker</a></li>
+                    <li><a href="#quiz">Health Quiz</a></li>
+                    <li><a href="survey.html">CSP Survey & Reports</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Vemu Institute Campus, P. Kothakota, Chittoor, AP, India</p>
+                <p><i class="fa-solid fa-envelope"></i> jahnavireddyvari30@gmail.com</p>
+                <p><i class="fa-solid fa-phone"></i> +91 99897 237213</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Project Swasthya. All Rights Reserved. Designed for College Community Service Project (SDG 3) - Vemu IT.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Feedback Viewer Modal -->
+    <div id="feedback-modal" class="feedback-modal-overlay hide">
+        <div class="feedback-modal glass">
+            <div class="feedback-modal-header">
+                <h3><i class="fa-solid fa-inbox"></i> Submitted Messages (Local Database)</h3>
+                <button id="close-feedback-modal" class="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="feedback-modal-body" id="feedback-modal-body">
+                <!-- Injected dynamically by JS -->
+            </div>
+            <div class="feedback-modal-footer">
+                <button id="clear-all-feedback" class="btn btn-secondary btn-sm ripple"><i class="fa-solid fa-trash"></i> Clear All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
