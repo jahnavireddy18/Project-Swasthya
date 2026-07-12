@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Schemes & Eligibility | Project Swasthya</title>
+    <!-- Google Fonts - Poppins & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .schemes-section { padding: 120px 0 60px; }
+        .scheme-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .scheme-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .scheme-title {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .scheme-desc { margin-bottom: 1.5rem; }
+        .eligibility-box, .docs-box {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--secondary-color);
+        }
+        .dark-mode .eligibility-box, .dark-mode .docs-box {
+            background: rgba(0, 0, 0, 0.2);
+        }
+        .eligibility-box h4, .docs-box h4 { margin-bottom: 0.5rem; color: var(--text-dark); }
+        .dark-mode .eligibility-box h4, .dark-mode .docs-box h4 { color: var(--text-light); }
+        .scheme-list { padding-left: 1.5rem; }
+        .scheme-list li { margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body class="light-mode">
+    
+    <!-- Sticky Header & Navigation -->
+    <header class="navbar-header" style="background: var(--nav-bg); backdrop-filter: blur(10px);">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-heart-pulse"></i> Project <span>Swasthya</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html#about" class="nav-link">About SDG 3</a></li>
+                    <li><a href="index.html#hygiene" class="nav-link">Hygiene</a></li>
+                    <li><a href="index.html#prevention" class="nav-link">Prevention</a></li>
+                    <li><a href="schemes.html" class="nav-link active"><i class="fa-solid fa-landmark-flag"></i> Gov Schemes</a></li>
+                    <li><a href="survey.html" class="nav-link"><i class="fa-solid fa-clipboard-list"></i> Survey</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Schemes Section -->
+    <section class="schemes-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Healthcare Access</span>
+                <h2>Government Health Schemes</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Explore major government health initiatives, their eligibility criteria, and required documents to avail benefits.</p>
+            </div>
+
+            <div class="scheme-grid">
+                
+                <!-- Ayushman Bharat -->
+                <div class="scheme-card">
+                    <h3 class="scheme-title"><i class="fa-solid fa-shield-heart"></i> Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)</h3>
+                    <p class="scheme-desc">The world's largest health insurance scheme fully financed by the government, providing a cover of Rs. 5 lakhs per family per year for secondary and tertiary care hospitalization.</p>
+                    
+                    <div class="eligibility-box">
+                        <h4><i class="fa-solid fa-user-check"></i> Eligibility Criteria</h4>
+                        <ul class="scheme-list">
+                            <li>Families listed in the SECC (Socio-Economic Caste Census) 2011 database.</li>
+                            <li>Families with no adult male earning member between age 16-59.</li>
+                            <li>Households with no land/living below the poverty line.</li>
+                            <li>SC/ST households.</li>
+                        </ul>
+                    </div>
+
+                    <div class="docs-box">
+                        <h4><i class="fa-regular fa-folder-open"></i> Required Documents</h4>
+                        <ul class="scheme-list">
+                            <li>Aadhaar Card or any other valid government ID.</li>
+                            <li>Ration Card (to determine household structure).</li>
+                            <li>PMJAY e-card (if already registered) or SECC name slip.</li>
+                            <li>Income Certificate / Caste Certificate (if applicable).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CGHS -->
+                <div class="scheme-card">
+                    <h3 class="scheme-title"><i class="fa-solid fa-building-user"></i> Central Government Health Scheme (CGHS)</h3>
+                    <p class="scheme-desc">Provides comprehensive healthcare facilities for Central Government employees, pensioners, and their dependents residing in CGHS covered cities.</p>
+                    
+                    <div class="eligibility-box">
+                        <h4><i class="fa-solid fa-user-check"></i> Eligibility Criteria</h4>
+                        <ul class="scheme-list">
+                            <li>All Central Government employees paying their salary from Central Civil Estimates.</li>
+                            <li>Pensioners drawing pension from Central Civil Estimates.</li>
+                            <li>Members of Parliament (MPs), Ex-MPs, Ex-Governors, Ex-Vice Presidents.</li>
+                            <li>Dependent family members residing with the primary cardholder.</li>
+                        </ul>
+                    </div>
+
+                    <div class="docs-box">
+                        <h4><i class="fa-regular fa-folder-open"></i> Required Documents</h4>
+                        <ul class="scheme-list">
+                            <li>Application form duly filled.</li>
+                            <li>Proof of residence.</li>
+                            <li>Proof of stay of dependents.</li>
+                            <li>Age proof of dependents.</li>
+                            <li>Pay slip / Pension Payment Order (PPO).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- National Health Mission -->
+                <div class="scheme-card">
+                    <h3 class="scheme-title"><i class="fa-solid fa-users-rays"></i> National Health Mission (NHM)</h3>
+                    <p class="scheme-desc">Encompasses two Sub-Missions, the National Rural Health Mission (NRHM) and the National Urban Health Mission (NUHM), aimed at providing accessible, affordable, and quality healthcare.</p>
+                    
+                    <div class="eligibility-box">
+                        <h4><i class="fa-solid fa-user-check"></i> Eligibility Criteria</h4>
+                        <ul class="scheme-list">
+                            <li>Programs under NHM target specific demographics (e.g., pregnant women, infants, children, adolescents).</li>
+                            <li>Janani Suraksha Yojana (JSY): Pregnant women from BPL families for institutional delivery.</li>
+                            <li>Rashtriya Bal Swasthya Karyakram (RBSK): Children from birth to 18 years for defect at birth, diseases, deficiencies, etc.</li>
+                        </ul>
+                    </div>
+
+                    <div class="docs-box">
+                        <h4><i class="fa-regular fa-folder-open"></i> Required Documents</h4>
+                        <ul class="scheme-list">
+                            <li>Aadhaar Card.</li>
+                            <li>BPL Ration Card (for specific targeted schemes like JSY).</li>
+                            <li>Mother and Child Protection (MCP) Card.</li>
+                            <li>Bank Account details for direct benefit transfer (DBT).</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Project Swasthya. Designed for SDG 3 Awareness.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Simple theme toggle for this page
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const body = document.body;
+        
+        // Check saved theme
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            body.classList.replace('light-mode', 'dark-mode');
+            themeToggleBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            if (body.classList.contains('light-mode')) {
+                body.classList.replace('light-mode', 'dark-mode');
+                themeToggleBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                body.classList.replace('dark-mode', 'light-mode');
+                themeToggleBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
+                localStorage.setItem('theme', 'light');
+            }
+        });
+    </script>
+</body>
+</html>
