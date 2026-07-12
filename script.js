@@ -917,3 +917,21 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
 });
+
+// Diet Plans Accordion Logic
+document.addEventListener('DOMContentLoaded', () => {
+    const dietCards = document.querySelectorAll('.diet-card');
+    dietCards.forEach(card => {
+        const header = card.querySelector('.diet-header');
+        if (header) {
+            header.addEventListener('click', () => {
+                // Close all others (optional, you can remove this if you want multiple open)
+                dietCards.forEach(c => {
+                    if (c !== card) c.classList.remove('active');
+                });
+                // Toggle current
+                card.classList.toggle('active');
+            });
+        }
+    });
+});
